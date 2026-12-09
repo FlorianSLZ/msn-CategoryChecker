@@ -205,3 +205,9 @@ body {
 .skip-link:focus {
   left: 0;
 }
+
+/* Text selection in msnugget CI green instead of the browser default blue. */
+::selection {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
