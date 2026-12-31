@@ -14,7 +14,7 @@
 
 Global Secure Access web content filtering policies are written against web categories — get the category wrong and you either block something you meant to allow or leave something reachable a policy was supposed to catch. Category Checker looks up the real category in seconds, so that's a two-second check instead of a policy-testing round trip.
 
-Built in the same [msnugget](https://msnugget.com/) design system as the rest of the tool family (see [`DESIGN.md`](./DESIGN.md)), adapted from [Error Hunter](https://errorhunter.app)'s reference design into an Astro + TypeScript + Tailwind stack.
+Built in the same [msnugget](https://msnugget.com/) design system as the rest of the tool family (see [`DESIGN.md`](./DESIGN.md)), adapted from [Error Hunter](https://errorhunter.msnugget.com)'s reference design into an Astro + TypeScript + Tailwind stack.
 
 ## Features
 
@@ -101,7 +101,7 @@ Free, independent, privacy-first tools for Microsoft admins — explore them all
 | [**MSFinder**](https://finder.msnugget.com) | Find any Microsoft admin portal setting in one search |
 | [**MSChanges**](https://mschanges.dev) | Track every change to Microsoft's documentation |
 | [**M365 Change Digest**](https://mcd.msnugget.com) | Every Microsoft 365 roadmap & Message Center change in one place |
-| [**Error Hunter**](https://errorhunter.app) | Resolve any Intune / Windows error code |
+| [**Error Hunter**](https://errorhunter.msnugget.com) | Resolve any Intune / Windows error code |
 | ⭐ **Category Checker** | Check a domain's Global Secure Access web category · **you are here** |
 
 ## Disclaimer

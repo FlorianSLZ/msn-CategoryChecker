@@ -59,7 +59,7 @@ spacing:
 
 # Design System: msnugget Category Checker
 
-This design system is adapted directly from [Error Hunter](https://errorhunter.app)'s (`msn-errorhunter`) reference design — same brand, same "Signal Palette," same component grammar. Only the domain-specific language changes: "error code" → "URL/domain," Intune error-family categories → web-filtering categories, single-winner lookup → multi-provider result grid.
+This design system is adapted directly from [Error Hunter](https://errorhunter.msnugget.com)'s (`msn-errorhunter`) reference design — same brand, same "Signal Palette," same component grammar. Only the domain-specific language changes: "error code" → "URL/domain," Intune error-family categories → web-filtering categories, single-winner lookup → multi-provider result grid.
 
 ## 1. Overview
 
